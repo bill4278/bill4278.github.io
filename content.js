@@ -1,6 +1,9 @@
 // Edit the text between quotation marks. Keep the commas and quotation marks.
 // For more examples and publishing instructions, see README.md.
 const profile = {
+  // 首页大标题分两行；第二行显示为斜体。
+  headline: "Imaging the",
+  headlineEmphasis: "unseen.",
   intro: "I'm Biao Huang, a postdoctoral research associate at Imperial College London. I develop ultrasound imaging methods to visualise the heart and its microvasculature.",
   email: "b.huang21@imperial.ac.uk",
   scholar: "https://scholar.google.com/citations?hl=en&user=3EHSww8AAAAJ&view_op=list_works&sortby=pubdate",
@@ -17,11 +20,22 @@ const profile = {
     { number: "03", title: "Ultrafast & 3D imaging", text: "High-frame-rate ultrasound acquisition and processing for cardiac and brain applications." }
   ],
   publications: [
-    { year: "2026", title: "Ultrasound localisation microscopy tracks testicular microvascular adaptations to endocrine function in male infertility", authors: "Papanikolaou N, Ya J, Huang B, et al.", venue: "EBioMedicine, 129", note: "Co-first author", doi: "https://doi.org/10.1016/j.ebiom.2026.106333"},
-    { year: "2025", title: "Multiphase myocardial microvascular flow dynamics revealed by transthoracic ultrasound localization microscopy in HCM and non-HCM patients", authors: "Huang B, Tonko J, et al.", venue: "JACC: Cardiovascular Imaging", note: "", doi: "https://doi.org/10.1016/j.jcmg.2025.06.004"},
-    { year: "2024", title: "Transthoracic ultrasound localization microscopy of myocardial vasculature in patients", authors: "Yan J, Huang B, et al.", venue: "Nature Biomedical Engineering", note: "Co-first author"， doi: "https://doi.org/10.1038/s41551-024-01206-6"},
-    { year: "2023", title: "Acceleration-Based Kalman Tracking for Super-Resolution Ultrasound Imaging in vivo", authors: "Huang B, Yan J, et al.", venue: "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control", note: "Co-first author", doi: "https://doi.org/10.1109/TUFFC.2023.3326863"},
+    { year: "2026", title: "Ultrasound localisation microscopy tracks testicular microvascular adaptations to endocrine function in male infertility", authors: "Papanikolaou N, Ya J, Huang B, et al.", venue: "EBioMedicine, 129", note: "Co-first author", doi: "10.1016/j.ebiom.2026.106333" },
+    { year: "2025", title: "Multiphase myocardial microvascular flow dynamics revealed by transthoracic ultrasound localization microscopy in HCM and non-HCM patients", authors: "Huang B, Tonko J, et al.", venue: "JACC: Cardiovascular Imaging", note: "", doi: "10.1016/j.jcmg.2025.06.004" },
+    { year: "2024", title: "Transthoracic ultrasound localization microscopy of myocardial vasculature in patients", authors: "Yan J, Huang B, et al.", venue: "Nature Biomedical Engineering", note: "Co-first author", doi: "10.1038/s41551-024-01206-6" },
+    { year: "2023", title: "Acceleration-Based Kalman Tracking for Super-Resolution Ultrasound Imaging in vivo", authors: "Huang B, Yan J, et al.", venue: "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control", note: "Co-first author", doi: "10.1109/TUFFC.2023.3326863" },
     { year: "In review", title: "Non-invasive ultrasound localisation microscopy of the endometrial microvasculature identifies women with unexplained recurrent pregnancy loss", authors: "Davies R, Huang B, et al.", venue: "Under review", note: "Co-first author" }
+  ],
+  // Funding 和 awards：复制一行，再修改日期、名称和说明。
+  funding: [
+    { date: "2026 — 2029", title: "Graham-Dixon Excellence Award", place: "Research Co-Investigator · Transthoracic super-resolution imaging for coronary microvascular visualization and characterisation." },
+    { date: "2026 — 2027", title: "Dame Julia Higgins Engineering Postdoc Collaborative Research Fund", place: "Principal Investigator · A combined ECG–ultrasound framework for cardiac wall motion assessment." }
+  ],
+  awards: [
+    { date: "2023", title: "Poster Session Co-winner", place: "European Symposium on Ultrasound Contrast Imaging" },
+    { date: "2022", title: "Challenge Co-winner", place: "International Ultrasonics Symposium" },
+    { date: "2016 — 2017", title: "National Scholarship", place: "Central South University" },
+    { date: "2014 — 2015", title: "National Scholarship", place: "Central South University" }
   ],
   experience: [
     { date: "2026 — PRESENT", title: "Postdoctoral Research Associate", place: "Imperial College London, UK" },

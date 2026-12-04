@@ -25,3 +25,4 @@ footer a{color:#eee}
 .figure-card img{display:block;width:100%;height:190px;object-fit:contain;background:white}
 .figure-label{display:block;padding:9px 12px;font-size:9px;line-height:1.4;letter-spacing:.09em;color:#666;font-weight:700}
 @media(max-width:750px){.hero-art.figure-gallery{height:auto}.figure-card img{height:180px}}
+@media(max-width:750px){.nav nav{gap:10px 18px}.nav nav a{white-space:nowrap}.hero h1{overflow-wrap:anywhere}}
