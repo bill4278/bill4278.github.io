@@ -1,0 +1,27 @@
+/* Monochrome theme; research images retain their original colours. */
+:root{--ink:#171717;--muted:#686868;--green:#363636;--cream:#fafafa;--line:#dedede;--accent:#eeeeee}
+.wordmark span,.eyebrow,.card-number,.date,.paper-year{color:#777}
+.nav a:hover,.text-link:hover{color:#777}
+.dot{background:#777}
+h1 em,h2 em{color:#777}
+.intro{color:#555}
+.hero-art{background:#e9e9e9;color:#777}
+.ticker{background:#171717;color:#eee}
+.ticker span{color:#bbb}
+.papers{background:#f0f0f0}
+.paper{border-color:#d1d1d1}
+.paper:last-child{border-color:#d1d1d1}
+.paper .venue{color:#555}
+.contact{background:#202020;color:#fafafa}
+.contact .eyebrow{color:#aaa}
+.contact h2 span{color:#aaa}
+.contact p:not(.eyebrow){color:#c7c7c7}
+.contact-links a{border-color:#666}
+.contact-links a:hover{color:#aaa}
+footer{background:#111;color:#aaa}
+footer a{color:#eee}
+.hero-art.figure-gallery{height:auto;overflow:visible;background:transparent;display:grid;gap:12px}
+.figure-card{background:#fff;border:1px solid #dedede;display:grid;grid-template-columns:1fr;overflow:hidden}
+.figure-card img{display:block;width:100%;height:190px;object-fit:contain;background:white}
+.figure-label{display:block;padding:9px 12px;font-size:9px;line-height:1.4;letter-spacing:.09em;color:#666;font-weight:700}
+@media(max-width:750px){.hero-art.figure-gallery{height:auto}.figure-card img{height:180px}}
